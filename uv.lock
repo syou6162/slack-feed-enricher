@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.14.*"
 
 [[package]]
@@ -180,18 +180,21 @@ wheels = [
 
 [[package]]
 name = "claude-agent-sdk"
-version = "0.1.40"
+version = "0.2.200"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
+    { name = "jsonschema" },
     { name = "mcp" },
+    { name = "sniffio" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6b/e3/fc014cc5fe1cc6ed1dfcf5940e11808f69d8fcb1d40b5b4e93fb5d469854/claude_agent_sdk-0.1.40.tar.gz", hash = "sha256:8e0db071853c4a45326e89594d6238f7b3cbbf77d9cd7d8da5b851135d8d4e71", size = 62436, upload-time = "2026-02-24T01:59:58.601Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2b/77/e84a39df2479c34d4a4b8b0371b175036a627934f86a82fd4d23f51fd880/claude_agent_sdk-0.2.200.tar.gz", hash = "sha256:bc3d07fb0597def9b53e18eaf3f2abd9f6358220617e431e8e3bb4ce23ca880c", size = 459033, upload-time = "2026-12-18T21:17:39.699Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/3e/285fc2bbe44fe16ed6391908edd54214f58ba6449ad537eb8f3c46275c5d/claude_agent_sdk-0.1.40-py3-none-macosx_11_0_arm64.whl", hash = "sha256:6dec9062a2147c724cab99160f2ae131297272d07e93911e6ac41a5e28aea1fe", size = 55607671, upload-time = "2026-02-24T01:59:44.108Z" },
-    { url = "https://files.pythonhosted.org/packages/01/6c/6d58f6072a30bd94b5bef5013b002c53ceeea1f7edc584ca08e9af4897ae/claude_agent_sdk-0.1.40-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:b2928a40bad21d490ec12981d48cdb4ead62dc02cf8c98f284e823458a7f54d2", size = 70323820, upload-time = "2026-02-24T01:59:47.076Z" },
-    { url = "https://files.pythonhosted.org/packages/e3/89/85dc86f841214a549e4e90d9f0faadf9c8dc5cbcbfa0a0d97f8dabeb7cc4/claude_agent_sdk-0.1.40-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:666a0549357ade4ff2fc5feee7fff9b7757f6a58bda6aabddd3158c7d8160182", size = 70924563, upload-time = "2026-02-24T01:59:50.498Z" },
-    { url = "https://files.pythonhosted.org/packages/57/33/33c5396f201a176b774fbcd41fa4e451959486a14b2f31d9e6e12ac640d1/claude_agent_sdk-0.1.40-py3-none-win_amd64.whl", hash = "sha256:bd4faf4af50e7b352838bf507b117310998197e4d0aadd24b6e8ba13d0b8ac98", size = 73265179, upload-time = "2026-02-24T01:59:54.708Z" },
+    { url = "https://files.pythonhosted.org/packages/04/0d/995eff4a3ab3d610c7ec3bed4e883638596e8d8c0cf06a17d0fcc76dfcb1/claude_agent_sdk-0.2.200-py3-none-macosx_11_0_arm64.whl", hash = "sha256:08258e931d3835b7ff3cf5d5e8fd9bc12e1464cd2a8183ab3d65f5ad9144414b", size = 150352931, upload-time = "2026-12-18T21:17:44.946Z" },
+    { url = "https://files.pythonhosted.org/packages/08/7c/25a67248f47caa70098d2aadcb487a6e0e90980dd4b2330a791f25734abb/claude_agent_sdk-0.2.200-py3-none-macosx_11_0_x86_64.whl", hash = "sha256:c3ac4d729f1655200d5612c9aa9b45f60c17793e25c2fd39cbe4094edbaa04bf", size = 151627763, upload-time = "2026-12-18T21:17:50.228Z" },
+    { url = "https://files.pythonhosted.org/packages/2e/fa/38f60347b0846fcfd478a97b375bf1515b52d66842a8aaffeff34065fe77/claude_agent_sdk-0.2.200-py3-none-manylinux_2_17_aarch64.whl", hash = "sha256:d286b63b54dc1325d0e6741f72a4375af0b4d8784d19b6301881fb3ce7deb87b", size = 159455817, upload-time = "2026-12-18T21:17:55.57Z" },
+    { url = "https://files.pythonhosted.org/packages/51/39/f6ae2c79c7ff2bc57b5885ba90a60d3acd1f6270a988d27d4ae9c878fc76/claude_agent_sdk-0.2.200-py3-none-manylinux_2_17_x86_64.whl", hash = "sha256:344b9033b3568ca50ba00b19dea6ed6fbb59dedc8dc3a6c47ab5697d978af210", size = 157318550, upload-time = "2026-12-18T21:18:00.71Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/89/9d5cf83754a096b1c1a2fa7fa681074fe06586e9085b4cd7f1021f2def5d/claude_agent_sdk-0.2.200-py3-none-win_amd64.whl", hash = "sha256:101e5e498a33af57119bd0ba6555ecbc927c2ad79f867c287ecf1cdb64e7f5d6", size = 160060452, upload-time = "2026-12-18T21:18:05.635Z" },
 ]
 
 [[package]]
@@ -881,7 +884,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "aiohttp", specifier = "==3.14.1" },
-    { name = "claude-agent-sdk", specifier = "==0.1.40" },
+    { name = "claude-agent-sdk", specifier = "==0.2.200" },
     { name = "googlenewsdecoder", specifier = "==0.1.7" },
     { name = "markdown-to-mrkdwn", specifier = "==0.3.3" },
     { name = "pydantic", specifier = "==2.12.5" },
@@ -900,6 +903,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/3a/18/784859b33a3f9c8cdaa1eda4115eb9fe72a0a37304718887d12991eeb2fd/slack_sdk-3.40.1.tar.gz", hash = "sha256:a215333bc251bc90abf5f5110899497bf61a3b5184b6d9ee35d73ebf09ec3fd0", size = 250379, upload-time = "2026-02-18T22:11:01.819Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/6e/e1/bb81f93c9f403e3b573c429dd4838ec9b44e4ef35f3b0759eb49557ab6e3/slack_sdk-3.40.1-py2.py3-none-any.whl", hash = "sha256:cd8902252979aa248092b0d77f3a9ea3cc605bc5d53663ad728e892e26e14a65", size = 313687, upload-time = "2026-02-18T22:11:00.027Z" },
+]
+
+[[package]]
+name = "sniffio"
+version = "1.3.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/a2/87/a6771e1546d97e7e041b6ae58d80074f81b7d5121207425c964ddf5cfdbd/sniffio-1.3.1.tar.gz", hash = "sha256:f4324edc670a0f49750a81b895f35c3adb843cca46f0530f79fc1babb23789dc", size = 20372, upload-time = "2024-02-25T23:20:04.057Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/e9/44/75a9c9421471a6c4805dbf2356f7c181a29c1879239abab1ea2cc8f38b40/sniffio-1.3.1-py3-none-any.whl", hash = "sha256:2f6da418d1f1e0fddd844478f41680e794e6051915791a034ff65e5f100525a2", size = 10235, upload-time = "2024-02-25T23:20:01.196Z" },
 ]
 
 [[package]]
